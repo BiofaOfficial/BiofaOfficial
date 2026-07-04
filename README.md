@@ -1,9 +1,10 @@
-## Hi there 👋
+## Hello World 👋
 
 <!--
 **BiofaOfficial/BiofaOfficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+-->
 
 - 🔭 I’m currently working on:
 Tool for transcribing audio and video content for businesses
@@ -16,4 +17,4 @@ new ideas, new projects, or old needs:
   - workflow automation
   - tools for professional firms
   - rapid prototyping
--->
+
