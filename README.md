@@ -3,11 +3,19 @@
 Turning complex data into streamlined business assets.
 I specialize in building intelligent tools that bridge the gap between raw information and actionable business value. My focus is on creating high-efficiency automation and AI-driven solutions that save time and scale operations.
 
-🚀 Featured Project: Intelligent Media Transcription Engine
-Currently optimizing a professional-grade tool for businesses.
+🚀 Featured Project: SBOB - Local-First Intelligence for Knowledge Organization.
+The digital evolution of the ancient scribe📜: intelligence that preserves your knowledge, locally.
 
-The Problem: Manual transcription is slow, expensive, and prone to error, creating a bottleneck in content workflows.
-The Solution: A high-performance tool designed to transcribe audio and video content with precision, turning raw media into structured, searchable, and ready-to-use business assets.
+The Problem:
+Meetings, lectures, and interviews generate vast amounts of knowledge, but documenting them is a manual bottleneck. Existing automation tools require uploading sensitive audio to the cloud—a non-negotiable risk for many professionals and firms.
+
+The Solution: SBOB
+SBOB transforms raw audio/video into structured intelligence (Minutes, Summaries, Study Guides, or Q&A) without ever leaving your local network.
+
+Privacy First: No data leaves your LAN. No external APIs, no cloud subscriptions, zero third-party access.
+Full Control: Everything runs on your own hardware (local GPU), ensuring absolute digital sovereignty.
+Smart Output: It doesn't just transcribe; it understands context, identifies speakers, and organizes knowledge into the exact format you need.
+"Two hours of recording go in; SBOB organizes the knowledge. All within your walls."
 
 🛠️ Core Expertise & Services
 I help businesses and professional firms automate their intelligence through:
